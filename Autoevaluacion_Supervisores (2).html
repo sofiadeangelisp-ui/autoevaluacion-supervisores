@@ -1,0 +1,1224 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autoevaluación para líderes – Supervisores</title>
+  <style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;margin:0;background:#f7f7fb;color:#222}
+.header{padding:24px 20px;background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.container{max-width:980px;margin:0 auto;padding:24px 20px}
+h1{font-size:28px;margin:0 0 6px}h2{font-size:18px;margin:0 0 12px}
+.desc{color:#555;margin:0 0 8px}
+.card{background:#fff;border:1px solid #eee;border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+.question{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed #eee}
+.question:last-child{border-bottom:0}
+.qtext{line-height:1.35}
+.options{display:flex;gap:8px}
+.opt{display:flex;align-items:center;gap:6px;padding:4px 6px;border:1px solid #e5e5e5;border-radius:999px}
+.bubble{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid #ddd}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap; margin-top:10px}
+button{border:0;background:#1e63ff;color:#fff;padding:12px 16px;border-radius:12px;font-weight:600;cursor:pointer}
+button.secondary{background:#f0f2f7;color:#1a1a1a}
+.pill{display:inline-block;background:#f8f9ff;border:1px solid #e7ebff;border-radius:999px;padding:8px 12px;margin-top:10px}
+.pill.warn{background:#fff8f2;border-color:#ffd0b3}
+.muted{color:#666;margin-left:6px}
+.total{font-size:18px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;margin-top:6px}
+th,td{border-bottom:1px solid #eee;padding:10px 8px;text-align:left}
+td.num{text-align:right}
+.footer{color:#666;font-size:12px;margin-top:6px}
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>Autoevaluación para líderes – Supervisores</h1>
+    <p class="desc">Leé cada afirmación y marcá la opción que mejor refleje tu práctica: 1 = Nunca · 2 = Rara vez · 3 = A veces · 4 = Frecuentemente · 5 = Siempre.</p>
+    <div class="actions">
+      <button type="submit" form="quizForm">Ver resultados</button>
+      <button type="button" id="resetBtn" class="secondary">Reiniciar</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <form id="quizForm">
+      
+    <section id="sec1" class="card">
+        <h2>1. COMUNICACIÓN Y ESCUCHA ACTIVA</h2>
+        
+        <div class="question">
+            <div class="qtext">1. Me aseguro de que mis instrucciones sean claras y comprendidas.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec1_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">2. Escucho activamente a los miembros del equipo sin interrumpir.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec1_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">3. Pido y doy retroalimentación de manera constructiva.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec1_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">4. Comunico cambios o decisiones con claridad y en el momento adecuado.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec1_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">5. Busco formas diferentes de explicar o comunicarme cuando noto que alguien no comprende o no se siente cómodo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec1_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec1_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec1_result"></div>
+    </section>
+    
+    <section id="sec2" class="card">
+        <h2>2. DESARROLLO DEL EQUIPO Y FEEDBACK</h2>
+        
+        <div class="question">
+            <div class="qtext">6. Identifico fortalezas y áreas de mejora en cada miembro del equipo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec2_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">7. Doy reconocimiento cuando alguien hace bien su trabajo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec2_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">8.Creo las condiciones para que cada persona del equipo pueda crecer, aprender y asumir nuevos retos.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec2_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">9. Realizo devoluciones de desempeño que ayudan al crecimiento.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec2_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">10. Cuando alguien de mi equipo comete un error, lo abordo en privado y convierto la situación en una oportunidad de aprendizaje</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec2_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec2_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec2_result"></div>
+    </section>
+    
+    <section id="sec3" class="card">
+        <h2>3. GESTIÓN EMOCIONAL Y AUTOCONCIENCIA</h2>
+        
+        <div class="question">
+            <div class="qtext">11. Identifico mis emociones y su impacto en el equipo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec3_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">12.Reconocer cuando me he equivocado y pedir disculpas sinceras a mi equipo es algo que realizo</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec3_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">13. Escucho sin reaccionar impulsivamente ante la crítica.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec3_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">14. Me mantengo sereno/a en momentos de presión.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec3_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">15. Reconozco cuándo necesito pedir ayuda o tomar distancia.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec3_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec3_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec3_result"></div>
+    </section>
+    
+    <section id="sec4" class="card">
+        <h2>4. RESOLUCIÓN DE CONFLICTOS</h2>
+        
+        <div class="question">
+            <div class="qtext">16. Abordo los conflictos del equipo de forma directa y respetuosa.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec4_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">17. Escucho todas las versiones antes de intervenir en un problema.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec4_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">18. Busco soluciones que beneficien al equipo, no solo a una parte.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec4_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">19. Actúo como traductor emocional ayudando a cada parte a entender la perspectiva de la otra</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec4_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">20. Aprendo de los conflictos para mejorar futuras situaciones.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec4_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec4_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec4_result"></div>
+    </section>
+    
+    <section id="sec5" class="card">
+        <h2>5. TOMA DE DECISIONES Y DELEGACIÓN</h2>
+        
+        <div class="question">
+            <div class="qtext">21. Tomo decisiones considerando la opinión del equipo cuando es posible.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec5_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">22. Explico el porqué de las decisiones importantes.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec5_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">23. Delego tareas según las capacidades y el desarrollo de cada persona.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec5_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">24. Confío en el criterio de los demás sin controlar todo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec5_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">25. Realizo un seguimiento efectivo sin invadir el trabajo de los demás.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec5_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec5_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec5_result"></div>
+    </section>
+    
+    <section id="sec6" class="card">
+        <h2>6. ADAPATABILIDAD Y LIDERAZGO SITUACIONAL</h2>
+        
+        <div class="question">
+            <div class="qtext">26. Sé cuándo ser más directivo y cuándo dar más autonomía.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec6_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">27. Cuando alguien del equipo parece abrumado, lo ayudo a establecer prioridades, que separe lo urgente de lo importante para recuperar su enfoque.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec6_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">28. Identifico cuándo un colaborador necesita apoyo emocional más que técnico.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec6_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">29. Me adapto a los cambios sin resistirme innecesariamente.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec6_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">30. Reviso mi forma de liderar en función de los resultados del equipo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec6_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec6_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec6_result"></div>
+    </section>
+    
+    <section id="sec7" class="card">
+        <h2>7. SER EJEMPLO PARA EL PERSONAL (CONFIANZA Y LIDERAZGO INSPIRADOR)</h2>
+        
+        <div class="question">
+            <div class="qtext">31. Cumplo lo que prometo y actúo de forma coherente con los valores que promuevo</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec7_q1" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q1" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q1" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q1" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q1" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">32. Me aseguro de que cada persona se sienta escuchada, valorada y respetada, incluso cuando piensa diferente</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec7_q2" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q2" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q2" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q2" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q2" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">33. Refuerzo comportamientos positivos y señalo oportunidades de mejora con respeto.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec7_q3" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q3" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q3" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q3" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q3" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">34. Me involucro activamente en prevenir y abordar situaciones de maltrato, acoso o factores psicosociales que afecten el bienestar del equipo.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec7_q4" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q4" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q4" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q4" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q4" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="question">
+            <div class="qtext">35. Mi equipo trabaja con pasión por lo que hacemos, no solo por miedo a las consecuencias.</div>
+            <div class="options">
+                <label class="opt">
+                    <input type="radio" name="sec7_q5" value="1" required>
+                    <span class="bubble">1</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q5" value="2" required>
+                    <span class="bubble">2</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q5" value="3" required>
+                    <span class="bubble">3</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q5" value="4" required>
+                    <span class="bubble">4</span>
+                </label>
+            
+                <label class="opt">
+                    <input type="radio" name="sec7_q5" value="5" required>
+                    <span class="bubble">5</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section-result" id="sec7_result"></div>
+    </section>
+    
+    </form>
+
+    <section id="resultsCard" class="card">
+      <h2>Resultados</h2>
+      <div id="overall"></div>
+      <table>
+        <thead><tr><th>Dimensión</th><th class="num">Puntaje</th><th>Interpretación</th></tr></thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <p class="footer">Guía: 21–25 Fortaleza · 16–20 Área en desarrollo · 11–15 Necesita atención · 5–10 Prioridad urgente.</p>
+    </section>
+  </div>
+
+  <script>
+  
+const thresholds = [{"min": 21, "max": 25, "label": "Fortaleza", "desc": "Este aspecto está consolidado en tu liderazgo."}, {"min": 16, "max": 20, "label": "Área en desarrollo", "desc": "Vas por buen camino; con práctica puede fortalecerse."}, {"min": 11, "max": 15, "label": "Necesita atención", "desc": "Hay desafíos que merecen tu foco y acciones concretas."}, {"min": 5, "max": 10, "label": "Prioridad urgente", "desc": "Requiere intervención inmediata y un plan de acción."}];
+
+function interpret(score) {
+  for (const t of thresholds) {
+    if (score >= t.min && score <= t.max) return t;
+  }
+  return null;
+}
+
+function computeScores() {
+  const result = {}
+  let overall = 0;
+  let answered = 0;
+  const sectionCards = document.querySelectorAll('section.card');
+  sectionCards.forEach((sec, i) => {
+    const qInputs = sec.querySelectorAll('.question');
+    let sum = 0;
+    let count = 0;
+    qInputs.forEach(q => {
+      const name = q.querySelector('input[type=radio]').name;
+      const checked = document.querySelector(`input[name="${name}"]:checked`);
+      if (checked) { sum += parseInt(checked.value); count += 1; }
+    });
+    overall += sum;
+    answered += count;
+    const interp = interpret(sum);
+    const resDiv = sec.querySelector('.section-result');
+    if (interp) {
+      resDiv.innerHTML = `<div class="pill">${sum} pts – <strong>${interp.label}</strong><span class="muted"> — ${interp.desc}</span></div>`;
+    } else {
+      resDiv.innerHTML = `<div class="pill warn">Completá todas las preguntas de esta sección.</div>`;
+    }
+    result[sec.id] = { score: sum, items: count, label: interp? interp.label : null };
+  });
+  return { result, overall, answered };
+}
+
+document.getElementById('quizForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const {result, overall, answered} = computeScores();
+  const totalQuestions = document.querySelectorAll('.question').length;
+  if (answered < totalQuestions) {
+    alert('Por favor completá todas las preguntas antes de ver el resultado.');
+    return;
+  }
+  const out = document.getElementById('overall');
+  out.innerHTML = `<div class="total">Puntaje total: <strong>${overall}</strong> sobre ${totalQuestions*5}</div>`;
+
+  // Build a simple results table
+  const table = document.getElementById('tableBody');
+  table.innerHTML = '';
+  for (const [secId, data] of Object.entries(result)) {
+    const title = document.querySelector(`#${secId} > h2`).textContent;
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${title}</td><td class="num">${data.score}</td><td>${data.label || '-'}</td>`;
+    table.appendChild(tr);
+  }
+
+  document.getElementById('resultsCard').scrollIntoView({ behavior: 'smooth' });
+});
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  document.getElementById('quizForm').reset();
+  document.querySelectorAll('.section-result').forEach(div => div.innerHTML = '');
+  document.getElementById('overall').innerHTML = '';
+  document.getElementById('tableBody').innerHTML = '';
+});
+
+  </script>
+</body>
+</html>
